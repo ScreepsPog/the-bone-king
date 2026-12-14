@@ -1,8 +1,14 @@
 # The Bone King
 
-A solo entry (Screeps) for the 2026 Epic AI MegaJam, theme "Director's Cut". You are the villain: a wizard king who
-raises the dead, builds an army of skeletons and takes back the kingdom. Built in Unreal Engine 5.9 and played in a
-web browser.
+Raise the dead, command a skeleton army and take back your kingdom. In this browser game, you play the villain.
+
+**[Play The Bone King on itch.io](https://screepspog.itch.io/the-bone-king)** · [Watch the video](https://www.youtube.com/watch?v=M4KswyhGeTI) · [Read the design document](docs/GDD.md)
+
+[![The wizard king faces a group of soldiers on a stone bridge while skeletons approach from the riverbank](DevLog/Images/2026-11-14-15-units-on-bridge.png)](https://screepspog.itch.io/the-bone-king)
+
+I built The Bone King solo as Screeps for the 2026 Epic AI MegaJam. The theme was "Director's Cut". I used Unreal Engine 5.9 and packaged the game for the web.
+
+The bridge above was a test of how units move across the river. [Read the battlefield test notes](DevLog/2026-11-14-15-battlefield-marksman-collision.md) or [see how the final web build came together](DevLog/2026-11-15-25-bolt-spear-plugins-web-build.md).
 
 This repository is the jam's open dev log: the code, the tools, the tests and a written record of every work session.
 
